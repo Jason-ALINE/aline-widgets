@@ -50,15 +50,12 @@ h3{font-size:20px;}
 .diagram-card svg,.lead-diagram svg,.step-diagram svg,.graph-wrap svg,.graph-wrap img,.diagram-card img{width:100% !important;max-width:none !important;height:auto !important;display:block;}
 .twocol:has(.diagram-card){grid-template-columns:1fr !important;max-width:none !important;}
 
-/* ---------- Phones ---------- */
+/* ---------- Phones (matches the native pages' Wix mobile layout) ---------- */
 @media(max-width:640px){
-  .wrap,.page{padding-left:16px !important;padding-right:16px !important;}
+  .wrap,.page{padding-left:20px !important;padding-right:20px !important;}
   .wrap-flush{padding:0 !important;}
-  .ahero{padding:28px 0 4px;}
-  .ahero .aeyebrow{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-  .ahero h1{font-size:26px !important;line-height:34px !important;}
-  .ahero .alede{min-height:0;margin-bottom:16px;}
-  .anav{gap:8px;}
-  .anav a{width:calc(50% - 4px) !important;font-size:13px;}
+  .ahero{padding:26px 0 4px;}
+  .ahero h1{font-size:26px !important;line-height:38px !important;}
+  .ahero .alede{min-height:0;margin-bottom:14px;}
   .diagram-card,.lead-diagram,.step-diagram{padding:10px !important;}
 }
