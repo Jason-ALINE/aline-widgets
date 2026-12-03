@@ -57,5 +57,7 @@ h3{font-size:20px;}
   .ahero{padding:26px 0 4px;}
   .ahero h1{font-size:26px !important;line-height:38px !important;}
   .ahero .alede{min-height:0;margin-bottom:14px;}
+  .anav{gap:8px;}
+  .anav a{width:auto !important;padding:0 13px;font-size:13px;}
   .diagram-card,.lead-diagram,.step-diagram{padding:10px !important;}
 }
