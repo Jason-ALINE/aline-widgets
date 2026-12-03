@@ -55,6 +55,7 @@ h3{font-size:20px;}
   .wrap,.page{padding-left:16px !important;padding-right:16px !important;}
   .wrap-flush{padding:0 !important;}
   .ahero{padding:28px 0 4px;}
+  .ahero .aeyebrow{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
   .ahero h1{font-size:26px !important;line-height:34px !important;}
   .ahero .alede{min-height:0;margin-bottom:16px;}
   .anav{gap:8px;}
