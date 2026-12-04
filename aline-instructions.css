@@ -28,9 +28,11 @@ h1,h2,h3{font-family:'Syne','Arial',sans-serif !important;font-weight:400 !impor
 .anav a.active{background:transparent;border-color:var(--aline-btn-active);}
 .anav a:hover,.anav a:focus-visible,.anav a:active{background:var(--aline-btn-active);border-color:transparent;color:#fff;}
 /* same button widths as the Wix buttons on the native pages */
-.anav a:nth-child(1){width:115px}.anav a:nth-child(2){width:170px}.anav a:nth-child(3){width:140px}
-.anav a:nth-child(4){width:125px}.anav a:nth-child(5){width:135px}.anav a:nth-child(6){width:105px}
-.anav a:nth-child(7){width:150px}.anav a:nth-child(8){width:160px}.anav a:nth-child(9){width:170px}
+/* widths keyed to the page each button links to (not position), so adding a button can't shift them (2026-12-04) */
+.anav a[href$="/introduction"]{width:115px}.anav a[href$="/alignment-tolerances"]{width:170px}.anav a[href$="/horizontal-move"]{width:140px}
+.anav a[href$="/vertical-move"]{width:125px}.anav a[href$="/soft-foot-check"]{width:135px}.anav a[href$="/sag-check"]{width:105px}
+.anav a[href$="/pipe-strain-check"]{width:150px}.anav a[href$="/thermal-movement"]{width:160px}.anav a[href$="/alignment-calculator"]{width:170px}
+.anav a[href$="/pump-alignment-guide"]{width:190px}
 .ahero + section,.ahero + main > section:first-child{padding-top:48px;border-top:none;}
 
 /* Instructions hub (/instructions) uses .page instead of .wrap */
