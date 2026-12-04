@@ -1,0 +1,8 @@
+/* v2 readability layer (2026-12-03, Jason): bigger body text, more visible links.
+   Loaded after aline-instructions.css on the *-v2.html pages. Hero (crumb/eyebrow/H1/lede/nav) is unchanged. */
+.body-text,.step-body,.step-list .txt,.plain-list li,.type-card .d,.more,.stat .val,.cards div,.callback,.step-desc{font-size:17px !important;line-height:1.7 !important;}
+.callout{font-size:16px !important;}
+.term,.result{font-size:15px !important;}
+.diagram-card .cap,.lead-diagram .cap,.step-diagram .cap{font-size:14px !important;}
+p:not(.acrumb) a:not(.btn),li a:not(.btn),.callout a,.cap a{color:var(--red-bright,#e8473b) !important;font-weight:700 !important;text-decoration:underline !important;text-underline-offset:3px;border-bottom:none !important;}
+p:not(.acrumb) a:not(.btn):hover,li a:not(.btn):hover{color:#fff !important;}
