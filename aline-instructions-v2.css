@@ -4,5 +4,5 @@
 .callout{font-size:16px !important;}
 .term,.result{font-size:15px !important;}
 .diagram-card .cap,.lead-diagram .cap,.step-diagram .cap{font-size:14px !important;}
-p:not(.acrumb) a:not(.btn),li a:not(.btn),.callout a,.cap a{color:var(--red-bright,#e8473b) !important;font-weight:700 !important;text-decoration:underline !important;text-underline-offset:3px;border-bottom:none !important;}
-p:not(.acrumb) a:not(.btn):hover,li a:not(.btn):hover{color:#fff !important;}
+p:not(.acrumb) a:not(.btn),li a:not(.btn),.callout a,.cap a{color:var(--red-bright,#e8473b) !important;font-weight:700 !important;text-decoration:none !important;border-bottom:none !important;}
+p:not(.acrumb) a:not(.btn):hover,li a:not(.btn):hover{color:#fff !important;text-decoration:underline !important;}
